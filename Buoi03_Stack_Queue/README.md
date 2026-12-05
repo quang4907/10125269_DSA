@@ -12,7 +12,7 @@ dotnet run --project Buoi03_Stack_Queue
 
 ## Kết quả chạy
 ~~~
-=== Bài 1: Kiểm tra biểu thức dấu ngoặc (Stack) ===
+=== Bài 1: Kiểm tra biểu thức dấu ngoặc ===
 Biểu thức: {[a + b] * (c - d)} -> Hợp lệ
 Biểu thức: ((a + b) * [c - d} -> Không hợp lệ
 Biểu thức: [(a + b) * c]) -> Không hợp lệ
@@ -24,7 +24,7 @@ Truy cập: github.com
 Nhấn Back -> youtube.com
 Nhấn Forward -> github.com
 
-=== Bài 3: Mô phỏng Call Stack (Stack) ===
+=== Bài 3: Mô phỏng Call Stack ===
 Gọi hàm: Main()
 Gọi hàm: TinhTong(5, 10)
 Gọi hàm: KiemTraSo(5)
@@ -34,7 +34,7 @@ Thoát khỏi: KiemTraSo(5)
 Thoát khỏi: TinhTong(5, 10)
 Thoát khỏi: Main()
 
-=== Bài 4: Hàng đợi in ấn Spooler (Queue) ===
+=== Bài 4: Hàng đợi in ấn Spooler ===
 Có 3 tài liệu đang chờ in:
 
 Đang in: BaoCao.pdf
@@ -43,12 +43,12 @@ Có 3 tài liệu đang chờ in:
 
 Đã in xong toàn bộ tài liệu.
 
-=== Bài 5: Truyền gói tin mạng (Queue) ===
+=== Bài 5: Truyền gói tin mạng ===
 Đã truyền thành công: [Gói 1: Xin chào]
 Đã truyền thành công: [Gói 2: Dữ liệu ảnh]
 Đã truyền thành công: [Gói 3: Xác nhận]
 
-=== Bài 6: Hàng đợi giao dịch ngân hàng (Queue) ===
+=== Bài 6: Hàng đợi giao dịch ngân hàng) ===
 Hiện có 3 khách đang chờ.
 
 Mời khách hàng: Số 1 - Nguyễn Văn An (Mở tài khoản)
